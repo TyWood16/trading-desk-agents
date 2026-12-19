@@ -1,0 +1,26 @@
+# secrets and local config: never commit
+.env
+.env.*
+*.key
+*.pem
+secrets/
+kalshi-key*
+*.session
+traders.json
+.claude/settings.local.json
+
+# live state, trade logs and research data (kept outside the repo)
+data/
+backups/
+scratch*/
+*.jsonl
+*.log
+
+# tooling
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

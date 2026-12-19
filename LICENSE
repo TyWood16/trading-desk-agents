@@ -1,0 +1,15 @@
+Documentation (CC BY 4.0)
+
+Copyright (c) 2026 Ty
+
+The files in this repository (README, shared-context.md, charter.md,
+jobs.json, desks/, skills/, .claude/skills/) are licensed under the
+Creative Commons Attribution 4.0 International License:
+https://creativecommons.org/licenses/by/4.0/
+
+.claude/skills/strategy-review/references/kalshi-live-lessons.md adapts
+material from agiprolabs/claude-trading-skills and
+tradermonty/claude-trading-skills, both under the MIT License. Credit for
+that material belongs to those projects; see the file for the commits used.
+
+This repository contains no trading code.
